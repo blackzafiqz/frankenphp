@@ -1,4 +1,4 @@
-ARG PHP_VERSION=8.3.37
+ARG PHP_VERSION=8.3.38
 FROM dunglas/frankenphp:php${PHP_VERSION} AS main
 ENV XDG_CONFIG_HOME=/tmp
 
